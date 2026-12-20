@@ -1,0 +1,7 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Speclara">
+  <rect x="0.75" y="0.75" width="94.5" height="94.5" rx="15.25" fill="#0D0D0D" stroke="#2A2A28" stroke-width="1.5"/>
+  <g transform="translate(8 12) scale(0.91)">
+    <path fill="#FAFAF8" d="M38 4 8 21a8 8 0 0 0-4 7v16a8 8 0 0 0 4 7l30 17c3 2 6 0 6-4V50L20 36l24-14V8c0-4-3-6-6-4Z"/>
+    <path fill="#FAFAF8" d="m50 4 30 17a8 8 0 0 1 4 7v16a8 8 0 0 1-4 7L50 68c-3 2-6 0-6-4V50l24-14-24-14V8c0-4 3-6 6-4Z"/>
+  </g>
+</svg>
