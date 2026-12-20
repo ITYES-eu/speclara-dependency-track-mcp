@@ -4,7 +4,7 @@
 
 Use your AI assistant to explore projects, components and findings in a dedicated Dependency-Track test instance. The server runs locally and connects your MCP client to the instance you configure.
 
-[Download RC2](https://speclara.com/downloads) · [Installation](INSTALL.md) · [Known limitations](KNOWN-LIMITATIONS.md) · [Licensing](#licensing-and-support)
+[MCPB on GitHub](https://github.com/ITYES-eu/speclara-dependency-track-mcp/releases/tag/v2026.12.10-rc2) · [Manual ZIP](https://speclara.com/downloads) · [Official MCP Registry (JSON)](https://registry.modelcontextprotocol.io/v0.1/servers/com.speclara%2Fdependency-track/versions/2026.12.10-rc2) · [Known limitations](KNOWN-LIMITATIONS.md) · [Licensing](#licensing-and-support)
 
 > **Full Sandbox permits writes.** The server can perform operations allowed by your API key without an additional confirmation for each call. Use an isolated test instance, synthetic data and a dedicated read-only key for the examples below.
 
@@ -15,15 +15,20 @@ Use your AI assistant to explore projects, components and findings in a dedicate
 | Signed release candidate | `2026.12.10-rc2` |
 | Target | Dependency-Track 5.1.1 |
 | Interface | 250 MCP tools generated from the API contracts |
-| Distribution | [Official package](https://speclara.com/downloads) · [Release manifest](https://speclara.com/downloads/dependency-track/2026.12.10-rc2/release-manifest.json) · [Manifest signature](https://speclara.com/downloads/dependency-track/2026.12.10-rc2/release-manifest.json.minisig) |
+| Manual ZIP | [Download and verify](https://speclara.com/downloads) · [Release manifest](https://speclara.com/downloads/dependency-track/2026.12.10-rc2/release-manifest.json) · [Manifest signature](https://speclara.com/downloads/dependency-track/2026.12.10-rc2/release-manifest.json.minisig) |
 
-This repository contains documentation. ITYES distributes the signed software through Speclara. The tool count describes the generated interface. Test coverage and known limitations are documented on the [download page](https://speclara.com/downloads).
+The tool count describes the generated interface. See [test coverage](release/2026.12.10-rc2/QUALIFICATION.md) for the workflows exercised in RC2.
+
+## Choose one installation method
+
+Both packages run locally. Verify the signature for the file you download before installing it.
+
+- **MCPB** — For a client that supports MCP bundles, stdio and secure credential storage, open the [GitHub release](https://github.com/ITYES-eu/speclara-dependency-track-mcp/releases/tag/v2026.12.10-rc2). Download the `.mcpb`, `.mcpb.sha256` and `.mcpb.minisig` files. Follow the release instructions to check the SHA-256 digest and detached Minisign signature, then import the bundle. This is the package listed as `com.speclara/dependency-track` in the MCP Registry.
+- **Manual ZIP** — Download the archive, release manifest and both signatures from [Speclara](https://speclara.com/downloads). [Verify the archive and manifest](https://speclara.com/security), then follow the [manual installation guide](INSTALL.md).
 
 ## First read-only session
 
-1. Download the package and its signature. Verify the archive and manifest using the [ITYES verification instructions](https://speclara.com/security) before running any code.
-2. Follow the installation guide for the selected release. Configure your MCP client with the test instance and supply credentials through your local configuration.
-3. Try the questions below with fictitious projects. Compare the answers with the Dependency-Track interface.
+Connect one installation to your isolated test instance using a read-only API key. Try the questions below with fictitious projects and compare the answers with the Dependency-Track interface.
 
 **Check the connection**
 
